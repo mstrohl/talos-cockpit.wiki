@@ -13,6 +13,7 @@ The main part of this WebApp is base on talosctl because it is the fastest way t
 * Fetching release and Pre-release
 * Enable/Disable automated System Upgrade
 * OnDemand System Upgrade
+* OnDemand System **Upgrade By Label**
 * Email reporting
 * Watch dmesg
 * Watch MachineConfig
