@@ -1,5 +1,6 @@
-Welcome to the talos-cockpit wiki!
-![Talos Cockpit](https://blog.dive-in-it.com/content/images/size/w2000/2024/12/talos-cockpit-header.png){width=100 height=100}
+<p align="center">
+<img src="https://blog.dive-in-it.com/content/images/size/w2000/2024/12/talos-cockpit-header.png" width="30%">
+</p>
 
 # What is Talos Cockpit?
 
