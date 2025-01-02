@@ -18,7 +18,9 @@ The main part of this WebApp is base on talosctl because it is the fastest way t
 * Watch dmesg
 * Watch MachineConfig
 * Patch machineConfig
+* Upgrade K8S
 
 ## APIs
-* enable/disable upgrade schedule for a node or a cluster
-* trigger upgrade for a node or a cluster
+* Enable/disable upgrade schedule for a node or a cluster
+* Trigger upgrade for a node or a cluster
+* Enable/disable K8S upgrade schedule for a node or a cluster
